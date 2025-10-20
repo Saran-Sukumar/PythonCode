@@ -1,0 +1,19 @@
+import random
+#randomizes the dice roll from 1-6 for two dice 
+dice1 = random.randint(1, 6)
+dice2 = random.randint(1, 6)
+
+#sum of the 2 dice
+sum_of_dice = dice1 + dice2
+
+print(f"You roll: (dice1) and (dice2)")
+
+if sum_of_dice == 7 or sum_of_dice == 11:
+    print("You win")
+elif dice1 == dice2:
+    print("Doubles, you win")
+elif dice1 == 6 and dice2 == 6:
+    print("Jackpot, double sixes!")
+else:
+    print("You lose, try again!")
+
